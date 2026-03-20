@@ -1,0 +1,10 @@
+D:\Aishwarya\Class\ASP.NET\FoodorderSystem\FoodorderSystem\bin\FoodorderSystem.dll
+D:\Aishwarya\Class\ASP.NET\FoodorderSystem\FoodorderSystem\bin\FoodorderSystem.pdb
+D:\Aishwarya\Class\ASP.NET\FoodorderSystem\FoodorderSystem\obj\Debug\FoodorderSystem.dll
+D:\Aishwarya\Class\ASP.NET\FoodorderSystem\FoodorderSystem\obj\Debug\FoodorderSystem.pdb
+D:\Aishwarya\Class\ASP.NET\FoodorderSystem\FoodorderSystem\obj\Debug\FoodorderSystem.csprojResolveAssemblyReference.cache
+E:\ASp Freamwork project\Project Backup\Food Order Project\Food Order Project\FoodorderSystem\FoodorderSystem\bin\FoodorderSystem.dll
+E:\ASp Freamwork project\Project Backup\Food Order Project\Food Order Project\FoodorderSystem\FoodorderSystem\bin\FoodorderSystem.pdb
+E:\ASp Freamwork project\Project Backup\Food Order Project\Food Order Project\FoodorderSystem\FoodorderSystem\obj\Debug\FoodorderSystem.csprojResolveAssemblyReference.cache
+E:\ASp Freamwork project\Project Backup\Food Order Project\Food Order Project\FoodorderSystem\FoodorderSystem\obj\Debug\FoodorderSystem.dll
+E:\ASp Freamwork project\Project Backup\Food Order Project\Food Order Project\FoodorderSystem\FoodorderSystem\obj\Debug\FoodorderSystem.pdb

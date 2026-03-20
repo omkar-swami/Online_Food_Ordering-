@@ -1,0 +1,607 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3B10D2A9-C822-485E-8617-37A542A52B63}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FoodorderSystem</RootNamespace>
+    <AssemblyName>FoodorderSystem</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="About.aspx" />
+    <Content Include="Account\ChangePassword.aspx" />
+    <Content Include="Account\ChangePasswordSuccess.aspx" />
+    <Content Include="Account\Login.aspx" />
+    <Content Include="Account\Register.aspx" />
+    <Content Include="Admin_dashboard.aspx" />
+    <Content Include="Admin_Login.aspx" />
+    <Content Include="Category.aspx" />
+    <Content Include="Customer.aspx" />
+    <Content Include="CustomerDashboard.aspx" />
+    <Content Include="image\Dimg3.jpeg" />
+    <Content Include="image\Dimg4.jpeg" />
+    <Content Include="image\logo2.png" />
+    <Content Include="image\logoimg.jpeg" />
+    <Content Include="image\logoimg2.jpeg" />
+    <Content Include="image\logoimg3.jpeg" />
+    <Content Include="ItemMaster.aspx" />
+    <Content Include="online_food_order\assets\css\main.css" />
+    <Content Include="online_food_order\assets\img\about-2.jpg" />
+    <Content Include="online_food_order\assets\img\about.jpg" />
+    <Content Include="online_food_order\assets\img\apple-touch-icon.png" />
+    <Content Include="online_food_order\assets\img\chefs\chefs-1.jpg" />
+    <Content Include="online_food_order\assets\img\chefs\chefs-2.jpg" />
+    <Content Include="online_food_order\assets\img\chefs\chefs-3.jpg" />
+    <Content Include="online_food_order\assets\img\events-1.jpg" />
+    <Content Include="online_food_order\assets\img\events-2.jpg" />
+    <Content Include="online_food_order\assets\img\events-3.jpg" />
+    <Content Include="online_food_order\assets\img\events-4.jpg" />
+    <Content Include="online_food_order\assets\img\favicon.png" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-1.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-2.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-3.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-4.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-5.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-6.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-7.jpg" />
+    <Content Include="online_food_order\assets\img\gallery\gallery-8.jpg" />
+    <Content Include="online_food_order\assets\img\hero-img.png" />
+    <Content Include="online_food_order\assets\img\logo.png" />
+    <Content Include="online_food_order\assets\img\menu\menu-item-1.png" />
+    <Content Include="online_food_order\assets\img\menu\menu-item-2.png" />
+    <Content Include="online_food_order\assets\img\menu\menu-item-3.png" />
+    <Content Include="online_food_order\assets\img\menu\menu-item-4.png" />
+    <Content Include="online_food_order\assets\img\menu\menu-item-5.png" />
+    <Content Include="online_food_order\assets\img\menu\menu-item-6.png" />
+    <Content Include="online_food_order\assets\img\reservation.jpg" />
+    <Content Include="online_food_order\assets\img\stats-bg.jpg" />
+    <Content Include="online_food_order\assets\img\team-shape.svg" />
+    <Content Include="online_food_order\assets\img\testimonials\testimonials-1.jpg" />
+    <Content Include="online_food_order\assets\img\testimonials\testimonials-2.jpg" />
+    <Content Include="online_food_order\assets\img\testimonials\testimonials-3.jpg" />
+    <Content Include="online_food_order\assets\img\testimonials\testimonials-4.jpg" />
+    <Content Include="online_food_order\assets\js\main.js" />
+    <Content Include="online_food_order\assets\myimg\Cake.jpeg" />
+    <Content Include="online_food_order\assets\myimg\CBiryani.jpeg" />
+    <Content Include="online_food_order\assets\myimg\CLolipop.jpeg" />
+    <Content Include="online_food_order\assets\myimg\dossa.jpeg" />
+    <Content Include="online_food_order\assets\myimg\icecream.jpeg" />
+    <Content Include="online_food_order\assets\myimg\malailassi.jpeg" />
+    <Content Include="online_food_order\assets\myimg\Puri.jpeg" />
+    <Content Include="online_food_order\assets\scss\Readme.txt" />
+    <Content Include="online_food_order\assets\vendor\aos\aos.cjs.js" />
+    <Content Include="online_food_order\assets\vendor\aos\aos.css" />
+    <Content Include="online_food_order\assets\vendor\aos\aos.esm.js" />
+    <Content Include="online_food_order\assets\vendor\aos\aos.js" />
+    <Content Include="online_food_order\assets\vendor\bootstrap-icons\bootstrap-icons.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap-icons\bootstrap-icons.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.rtl.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.rtl.min.css" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\css\prb.txt" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.bundle.js" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.esm.js" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.esm.min.js" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="online_food_order\assets\vendor\glightbox\css\glightbox.css" />
+    <Content Include="online_food_order\assets\vendor\glightbox\css\glightbox.min.css" />
+    <Content Include="online_food_order\assets\vendor\glightbox\js\glightbox.js" />
+    <Content Include="online_food_order\assets\vendor\glightbox\js\glightbox.min.js" />
+    <Content Include="online_food_order\assets\vendor\php-email-form\validate.js" />
+    <Content Include="online_food_order\assets\vendor\purecounter\purecounter_vanilla.js" />
+    <Content Include="online_food_order\assets\vendor\swiper\swiper-bundle.min.css" />
+    <Content Include="online_food_order\assets\vendor\swiper\swiper-bundle.min.js" />
+    <Content Include="online_food_order\forms\Readme.txt" />
+    <Content Include="online_food_order\index.html" />
+    <Content Include="online_food_order\Readme.txt" />
+    <Content Include="online_food_order\starter-page.html" />
+    <Content Include="OrderDetails.aspx" />
+    <Content Include="OrderMaster.aspx" />
+    <Content Include="Payment.aspx" />
+    <Content Include="Reoprts\frmCategory.aspx" />
+    <Content Include="Reoprts\frmCategoryWiseItemMaster.aspx" />
+    <Content Include="Reoprts\frmCustomer.aspx" />
+    <Content Include="Reoprts\frmCustomerWiseOrderMaster.aspx" />
+    <Content Include="Reoprts\frmDateWiseOrderMaster.aspx" />
+    <Content Include="Reoprts\frmDateWisePayment.aspx" />
+    <Content Include="Reoprts\frmItemMaster.aspx" />
+    <Content Include="Reoprts\frmItemMasterWiseOrderDetails.aspx" />
+    <Content Include="Reoprts\frmOderMasterWisePayment.aspx" />
+    <Content Include="Reoprts\frmOrderDetails.aspx" />
+    <Content Include="Reoprts\frmOrderMaster.aspx" />
+    <Content Include="Reoprts\frmOrderMasterWiseOrderDetails.aspx" />
+    <Content Include="Reoprts\frmPayment.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Registration.aspx" />
+    <Content Include="Search\Cancel_item.aspx" />
+    <Content Include="Search\Checkout.aspx" />
+    <Content Include="Search\CustomerOrder.aspx" />
+    <Content Include="Search\Invoice.aspx" />
+    <Content Include="Search\itemDetails.aspx" />
+    <Content Include="Search\SearchAll.aspx" />
+    <Content Include="Search\ShowCart.aspx" />
+    <Content Include="image\background.jpg" />
+    <Content Include="User_Login.aspx" />
+    <Content Include="ValidationLibrary .js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.designer.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_dashboard.aspx.cs">
+      <DependentUpon>Admin_dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin_dashboard.aspx.designer.cs">
+      <DependentUpon>Admin_dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_Login.aspx.cs">
+      <DependentUpon>Admin_Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin_Login.aspx.designer.cs">
+      <DependentUpon>Admin_Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Category.aspx.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Category.aspx.designer.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Customer.aspx.cs">
+      <DependentUpon>Customer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Customer.aspx.designer.cs">
+      <DependentUpon>Customer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerDashboard.aspx.cs">
+      <DependentUpon>CustomerDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerDashboard.aspx.designer.cs">
+      <DependentUpon>CustomerDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMaster.aspx.cs">
+      <DependentUpon>ItemMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMaster.aspx.designer.cs">
+      <DependentUpon>ItemMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OrderDetails.aspx.cs">
+      <DependentUpon>OrderDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OrderDetails.aspx.designer.cs">
+      <DependentUpon>OrderDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OrderMaster.aspx.cs">
+      <DependentUpon>OrderMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OrderMaster.aspx.designer.cs">
+      <DependentUpon>OrderMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Payment.aspx.cs">
+      <DependentUpon>Payment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Payment.aspx.designer.cs">
+      <DependentUpon>Payment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reoprts\frmCategory.aspx.cs">
+      <DependentUpon>frmCategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmCategory.aspx.designer.cs">
+      <DependentUpon>frmCategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmCategoryWiseItemMaster.aspx.cs">
+      <DependentUpon>frmCategoryWiseItemMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmCategoryWiseItemMaster.aspx.designer.cs">
+      <DependentUpon>frmCategoryWiseItemMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmCustomer.aspx.cs">
+      <DependentUpon>frmCustomer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmCustomer.aspx.designer.cs">
+      <DependentUpon>frmCustomer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmCustomerWiseOrderMaster.aspx.cs">
+      <DependentUpon>frmCustomerWiseOrderMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmCustomerWiseOrderMaster.aspx.designer.cs">
+      <DependentUpon>frmCustomerWiseOrderMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmDateWiseOrderMaster.aspx.cs">
+      <DependentUpon>frmDateWiseOrderMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmDateWiseOrderMaster.aspx.designer.cs">
+      <DependentUpon>frmDateWiseOrderMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmDateWisePayment.aspx.cs">
+      <DependentUpon>frmDateWisePayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmDateWisePayment.aspx.designer.cs">
+      <DependentUpon>frmDateWisePayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmItemMaster.aspx.cs">
+      <DependentUpon>frmItemMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmItemMaster.aspx.designer.cs">
+      <DependentUpon>frmItemMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmItemMasterWiseOrderDetails.aspx.cs">
+      <DependentUpon>frmItemMasterWiseOrderDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmItemMasterWiseOrderDetails.aspx.designer.cs">
+      <DependentUpon>frmItemMasterWiseOrderDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmOderMasterWisePayment.aspx.cs">
+      <DependentUpon>frmOderMasterWisePayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmOderMasterWisePayment.aspx.designer.cs">
+      <DependentUpon>frmOderMasterWisePayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmOrderDetails.aspx.cs">
+      <DependentUpon>frmOrderDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmOrderDetails.aspx.designer.cs">
+      <DependentUpon>frmOrderDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmOrderMaster.aspx.cs">
+      <DependentUpon>frmOrderMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmOrderMaster.aspx.designer.cs">
+      <DependentUpon>frmOrderMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmOrderMasterWiseOrderDetails.aspx.cs">
+      <DependentUpon>frmOrderMasterWiseOrderDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmOrderMasterWiseOrderDetails.aspx.designer.cs">
+      <DependentUpon>frmOrderMasterWiseOrderDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\frmPayment.aspx.cs">
+      <DependentUpon>frmPayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reoprts\frmPayment.aspx.designer.cs">
+      <DependentUpon>frmPayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reoprts\rptCategory.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptCategory.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reoprts\rptCustomer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptCustomer.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reoprts\rptItemMaster.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptItemMaster.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reoprts\rptOrderDetails.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOrderDetails.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reoprts\rptOrderMaster.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOrderMaster.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reoprts\rptPayment.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptPayment.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Registration.aspx.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registration.aspx.designer.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\Cancel_item.aspx.cs">
+      <DependentUpon>Cancel_item.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\Cancel_item.aspx.designer.cs">
+      <DependentUpon>Cancel_item.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\Checkout.aspx.cs">
+      <DependentUpon>Checkout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\Checkout.aspx.designer.cs">
+      <DependentUpon>Checkout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\CustomerOrder.aspx.cs">
+      <DependentUpon>CustomerOrder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\CustomerOrder.aspx.designer.cs">
+      <DependentUpon>CustomerOrder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\Invoice.aspx.cs">
+      <DependentUpon>Invoice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\Invoice.aspx.designer.cs">
+      <DependentUpon>Invoice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\itemDetails.aspx.cs">
+      <DependentUpon>itemDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\itemDetails.aspx.designer.cs">
+      <DependentUpon>itemDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\SearchAll.aspx.cs">
+      <DependentUpon>SearchAll.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\SearchAll.aspx.designer.cs">
+      <DependentUpon>SearchAll.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\ShowCart.aspx.cs">
+      <DependentUpon>ShowCart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Search\ShowCart.aspx.designer.cs">
+      <DependentUpon>ShowCart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="User_Login.aspx.cs">
+      <DependentUpon>User_Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User_Login.aspx.designer.cs">
+      <DependentUpon>User_Login.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Uploads\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\Web.config" />
+    <Content Include="Site.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Reoprts\rptCategory.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptCategory.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reoprts\rptCustomer.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptCustomer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reoprts\rptItemMaster.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptItemMaster.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reoprts\rptOrderDetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOrderDetails.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reoprts\rptOrderMaster.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOrderMaster.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reoprts\rptPayment.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPayment.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="online_food_order\assets\.DS_Store" />
+    <None Include="online_food_order\assets\img\.DS_Store" />
+    <None Include="online_food_order\assets\vendor\.DS_Store" />
+    <None Include="online_food_order\assets\vendor\aos\aos.js.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap-icons\bootstrap-icons.json" />
+    <None Include="online_food_order\assets\vendor\bootstrap-icons\bootstrap-icons.scss" />
+    <None Include="online_food_order\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff" />
+    <None Include="online_food_order\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff2" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.rtl.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\css\bootstrap.rtl.min.css.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.bundle.js.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.bundle.min.js.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.esm.js.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.esm.min.js.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.js.map" />
+    <None Include="online_food_order\assets\vendor\bootstrap\js\bootstrap.min.js.map" />
+    <None Include="online_food_order\assets\vendor\purecounter\purecounter_vanilla.js.map" />
+    <None Include="online_food_order\assets\vendor\swiper\swiper-bundle.min.js.map" />
+    <None Include="online_food_order\forms\book-a-table.php" />
+    <None Include="online_food_order\forms\contact.php" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59429</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
